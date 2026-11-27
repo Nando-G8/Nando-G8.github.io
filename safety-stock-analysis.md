@@ -5,7 +5,6 @@ title: Safety Stock Analysis
 
 # Safety Stock Analysis
 
-[View the GitHub repository](https://github.com/Nando-G8/Assignments) · [View the full notebook](https://github.com/Nando-G8/Assignments/blob/main/notebooks/safety_stock_analysis.ipynb)
 
 ---
 
@@ -79,3 +78,6 @@ Revised the cleaning approach, aggregated demand by SKU, and calculated safety s
 - **Tools:** Python, pandas, NumPy, SciPy, Jupyter Notebook
 
 [← Back to Home](./)
+
+[View the GitHub repository](https://github.com/Nando-G8/Assignments) · [View the full notebook](https://github.com/Nando-G8/Assignments/blob/main/notebooks/safety_stock_analysis.ipynb)
+
