@@ -77,6 +77,7 @@ Revised the cleaning approach, aggregated demand by SKU, and calculated safety s
 - **Statistical modeling:** testing demand distributions and applying normal, negative binomial, and non-parametric safety stock methods
 - **Tools:** Python, pandas, NumPy, SciPy, Jupyter Notebook
 
+---
 
 - [View the GitHub repository](https://github.com/Nando-G8/Assignments)
 - [View the full notebook](https://github.com/Nando-G8/Assignments/blob/main/notebooks/safety_stock_analysis.ipynb)
