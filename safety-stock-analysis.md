@@ -7,7 +7,7 @@ title: Safety Stock Analysis
 
 **OM 620 Group Project** · Fernando Green, Tyler Hensel, Jacob Ramer, Elise Wallace
 
-[View the GitHub repository](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME) · [View the full notebook](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME/blob/main/notebooks/safety_stock_analysis.ipynb)
+[View the GitHub repository](https://github.com/Nando-G8/Assignments) · [View the full notebook](https://github.com/Nando-G8/Assignments/blob/main/notebooks/safety_stock_analysis.ipynb)
 
 ---
 
