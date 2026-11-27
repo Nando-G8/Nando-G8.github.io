@@ -79,5 +79,6 @@ Revised the cleaning approach, aggregated demand by SKU, and calculated safety s
 
 [← Back to Home](./)
 
-[View the GitHub repository](https://github.com/Nando-G8/Assignments) · [View the full notebook](https://github.com/Nando-G8/Assignments/blob/main/notebooks/safety_stock_analysis.ipynb)
+- [View the GitHub repository](https://github.com/Nando-G8/Assignments)
+- [View the full notebook](https://github.com/Nando-G8/Assignments/blob/main/notebooks/safety_stock_analysis.ipynb)
 
