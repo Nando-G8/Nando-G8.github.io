@@ -5,7 +5,7 @@ title: Safety Stock Analysis
 
 # Safety Stock Analysis
 
-[View the GitHub repository](https://github.com/Nando-G8/Assignments.git) · [View the full notebook](https://github.com/Nando-G8/Assignments/tree/7d763804a095b6225fbcd7526acba83654ddaa8c/notebooks)
+[View the GitHub repository](https://github.com/Nando-G8/Assignments) · [View the full notebook](https://github.com/Nando-G8/Assignments/blob/main/notebooks/safety_stock_analysis.ipynb)
 
 ---
 
