@@ -66,3 +66,4 @@ Program management professional with over five years of experience supporting Na
 ## Completed Projects
 
 [View my e-portfolio guide](https://nando-g8.github.io/workforce-development-portfolio/)
+[Safety Stock Analysis](safety-stock-analysis.html)
