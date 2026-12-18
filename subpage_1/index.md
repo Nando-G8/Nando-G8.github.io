@@ -216,3 +216,5 @@ After deployment completes, visit your website in a browser:
 https://<your_github_username>.github.io
 
 ### If the page loads and shows your updated content, the site has been successfully deployed.
+
+[← Back to Home](./)
