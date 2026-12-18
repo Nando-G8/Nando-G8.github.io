@@ -23,7 +23,7 @@ title: Transportation Cost Estimation and Forecasting
 
 **The analysis** (Assignment 2) tested that plan on real invoice data and found what drives the delay:
 - Invoice delays range from 1 to 120 days (median 12).
-- **Transportation mode is the best predictor of invoice timing.** Parcels are invoiced the next day, while less-than-container ocean shipments can take up to 120 days.
+- Transportation mode is the best predictor of invoice timing. Parcels are invoiced the next day, while less-than-container ocean shipments can take up to 120 days.
 - Delay is the same in every region, but the non-US sites (Guangzhou, Chon Buri, Rotterdam) have more invoices arriving after 5 weeks.
 - Monthly costs show both seasonality and trend: they climb every January through November, drop in December, and grow each year.
 
