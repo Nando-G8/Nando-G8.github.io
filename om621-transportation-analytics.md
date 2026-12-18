@@ -5,7 +5,7 @@ title: Transportation Cost Estimation and Forecasting
 
 # Transportation Cost Estimation and Forecasting
 
-**OM 621 Advanced Visual Analytics** · Fernando Green
+**OM 621 Advanced Visual Analytics**
 
 
 ## Executive Summary
