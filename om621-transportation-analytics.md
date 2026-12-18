@@ -52,7 +52,7 @@ All datasets were provided as course materials.
 Before touching the data, I defined **who** needs to act, **what** they need to know, and **how** to tell them.
 
 - **Who:** the director of supply chain and the leaders of the divisions that initiate internal (intra-company) and external (customer-order) transportation tasks.
-- **What they need to know:** total transportation costs, which shipments are causing problems, which transportation methods have delay issues, and which divisions are affected.
+- **What** they need to know: total transportation costs, which shipments are causing problems, which transportation methods have delay issues, and which divisions are affected.
 - **How:** a live presentation to guide the audience through the issues and solution, supported by a detailed document with exact dates, costs and problem shipments.
 
 ### The 3-Minute Story
