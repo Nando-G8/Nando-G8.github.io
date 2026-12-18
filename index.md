@@ -67,3 +67,4 @@ Program management professional with over five years of experience supporting Na
 
 - [View my e-portfolio guide](https://nando-g8.github.io/workforce-development-portfolio/)
 - [Safety Stock Analysis](safety-stock-analysis.html)
+- [Transportation Cost Estimation and Forecasting](om621-transportation-analytics.html)
