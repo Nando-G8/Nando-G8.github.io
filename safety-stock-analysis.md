@@ -5,7 +5,6 @@ title: Safety Stock Analysis
 
 # Safety Stock Analysis for Make-to-Stock Products
 
-**OSBA 620 Group Project** · Fernando Green, Tyler Hensel, Jacob Ramer, Elise Wallace
 
 ## Aim
 
