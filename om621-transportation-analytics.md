@@ -9,7 +9,7 @@ title: Transportation Cost Estimation and Forecasting
 
 ## Executive Summary
 
-**The problem.** A company's divisions ship goods to customers and between their own facilities, mostly through third-party carriers by truck, ocean container, air and parcel. Invoices for these shipments often arrive **weeks to months after the goods ship**. That delay makes it hard for the director of supply chain to budget for transportation costs and to assign costs to the right division.
+**The problem.** A company's divisions ship goods to customers and between their own facilities, mostly through third-party carriers by truck, ocean container, air and parcel. Invoices for these shipments often arrive weeks to months after the goods ship. That delay makes it hard for the director of supply chain to budget for transportation costs and to assign costs to the right division.
 
 **How I approached it, across three assignments:**
 
@@ -19,15 +19,15 @@ title: Transportation Cost Estimation and Forecasting
 | 2 | **The analysis** | Python (pandas, plotnine) | Explored 208,799 shipment invoices and built refined "before and after" visuals |
 | 3 | **The tool** | Power BI | Built an interactive dashboard with cost breakdowns, delay analysis and a 12-month cost forecast |
 
-**The story** (Assignment 1) set the plan: invoice delays cause inaccurate budgets, so use historical shipment data to **project costs before the invoice arrives**, and check the projections against actual invoices.
+**The story** (Assignment 1) set the plan: invoice delays cause inaccurate budgets, so use historical shipment data to project costs before the invoice arrives, and check the projections against actual invoices.
 
 **The analysis** (Assignment 2) tested that plan on real invoice data and found what drives the delay:
-- Invoice delays range from **1 to 120 days** (median 12).
+- Invoice delays range from 1 to 120 days (median 12).
 - **Transportation mode is the best predictor of invoice timing.** Parcels are invoiced the next day, while less-than-container ocean shipments can take up to 120 days.
-- Delay is the **same in every region**, but the non-US sites (Guangzhou, Chon Buri, Rotterdam) have more invoices arriving after 5 weeks.
-- Monthly costs show **both seasonality and trend**: they climb every January through November, drop in December, and grow each year.
+- Delay is the same in every region, but the non-US sites (Guangzhou, Chon Buri, Rotterdam) have more invoices arriving after 5 weeks.
+- Monthly costs show both seasonality and trend: they climb every January through November, drop in December, and grow each year.
 
-**The tool** (Assignment 3) puts those findings in front of the director: total cost and average delay by site, delay variability by mode, and a **12-month forecast** of monthly transportation cost, filterable by site, division and mode.
+**The tool** (Assignment 3) puts those findings in front of the director: total cost and average delay by site, delay variability by mode, and a 12-month forecast of monthly transportation cost, filterable by site, division and mode.
 
 <img src="https://raw.githubusercontent.com/Nando-G8/OM621-Assignments/main/pbi/dashboard_forecasting_by_mode.png" alt="Power BI forecast page: monthly transportation cost from 2022 to 2024 with a dashed 12-month forecast for 2025" width="800">
 
