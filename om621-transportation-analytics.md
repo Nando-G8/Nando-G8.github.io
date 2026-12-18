@@ -49,7 +49,7 @@ All datasets were provided as course materials.
 
 ## Assignment 1: The 3-Minute Story and Storyboard
 
-Before touching the data, I defined **who** needs to act, **what** they need to know, and **how** to tell them.
+Before transforming the data, I defined **who** needs to act, **what** they need to know, and **how** to tell them.
 
 - **Who:** the director of supply chain and the leaders of the divisions that initiate internal (intra-company) and external (customer-order) transportation tasks.
 - **What** they need to know: total transportation costs, which shipments are causing problems, which transportation methods have delay issues, and which divisions are affected.
@@ -77,7 +77,7 @@ Before touching the data, I defined **who** needs to act, **what** they need to 
 
 ## Assignment 2: Python Visual Analysis
 
-Using pandas and plotnine, I explored the invoice data and refined each visual from a default "before" chart to a focused "after" chart, applying course design principles: decluttering, preattentive highlighting, small multiples and takeaway titles. Notebook: [View the notebook](https://github.com/Nando-G8/OM621-Assignments/blob/main/notebooks/assignment_2.ipynb)
+Using pandas and plotnine, I explored the invoice data and refined each visual from a default "before" chart to a focused "after" chart. Notebook: [View the notebook](https://github.com/Nando-G8/OM621-Assignments/blob/main/notebooks/assignment_2.ipynb)
 
 **Key findings:**
 - **Volume by site:** US77 (Louisville) placed the most transportation tasks (113,989), and it leads in every region.
