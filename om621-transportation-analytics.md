@@ -77,7 +77,8 @@ Before transforming the data, I defined **who** needs to act, **what** they need
 
 ## Assignment 2: Python Visual Analysis
 
-Using pandas and plotnine, I explored the invoice data and refined each visual from a default "before" chart to a focused "after" chart. Notebook: [View the notebook](https://github.com/Nando-G8/OM621-Assignments/blob/main/notebooks/assignment_2.ipynb)
+Using pandas and plotnine, I explored the invoice data and refined each visual from a default "before" chart to a focused "after" chart. 
+Notebook: [View the notebook](https://github.com/Nando-G8/OM621-Assignments/blob/main/notebooks/assignment_2.ipynb)
 
 **Key findings:**
 - **Volume by site:** US77 (Louisville) placed the most transportation tasks (113,989), and it leads in every region.
