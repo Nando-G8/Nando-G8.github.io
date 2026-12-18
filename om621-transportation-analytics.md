@@ -121,13 +121,6 @@ Project overview, data sources, glossary and contact information, reachable from
 
 ---
 
-## Skills Demonstrated
-
-- **Data storytelling:** defining the audience, a 3-minute story and a storyboard before analysis
-- **Data cleaning and feature engineering:** handling missing values and creating an invoice delay feature in Python
-- **Data visualization:** refining default charts into focused visuals with plotnine (decluttering, highlighting, small multiples)
-- **Business intelligence:** Power BI ETL with Power Query, star-schema data modeling, DAX, interactive slicers and forecasting
-- **Tools:** Python (pandas, NumPy, plotnine), Jupyter Notebook, Microsoft Power BI
 
 ## Contact
 
