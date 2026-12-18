@@ -2,6 +2,12 @@
 
 Program management professional with over five years of experience supporting Navy-funded workforce development programs. I started as an intern and worked my way into a business leadership role, gaining hands-on experience in workforce development, stakeholder coordination, and operational improvement. I am now building on that foundation by developing technical skills in business analytics, data management, and project execution.
 
+## Completed Projects
+
+- [View my e-portfolio guide](https://nando-g8.github.io/workforce-development-portfolio/)
+- [Safety Stock Analysis](safety-stock-analysis.html)
+- [Transportation Cost Estimation and Forecasting](om621-transportation-analytics.html)
+
 ## Skills
 
 - **Budget Forecasting**
@@ -62,9 +68,3 @@ Program management professional with over five years of experience supporting Na
 - GitHub: [github.com/Nando-G8](https://github.com/Nando-G8)
 - LinkedIn: [linkedin.com/in/fernando-green](https://linkedin.com/in/fernando-green)
 - Email: green268@csusm.edu
-
-## Completed Projects
-
-- [View my e-portfolio guide](https://nando-g8.github.io/workforce-development-portfolio/)
-- [Safety Stock Analysis](safety-stock-analysis.html)
-- [Transportation Cost Estimation and Forecasting](om621-transportation-analytics.html)
