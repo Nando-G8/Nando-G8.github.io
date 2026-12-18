@@ -207,4 +207,4 @@ https://your_github_username.github.io
 ![E-portfolio screenshot](https://github.com/user-attachments/assets/31093d74-0cdc-4284-a021-71b6745ace60)
 
 
-[← Back to Home](./)
+[← Back to Home](../)
